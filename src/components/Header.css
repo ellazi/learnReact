@@ -1,0 +1,9 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.inline-list li {
+  display: inline;
+  margin-left: 2rem;
+}

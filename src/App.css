@@ -1,0 +1,17 @@
+h1, h2, h3, h4, h5, h6, a {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  color: #222222;
+  background-color: #FAF8EF;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
